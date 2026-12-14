@@ -1,10 +1,11 @@
 {
-  "accentColor": "",
-  "cssTheme": "Minimal",
+  "accentColor": "#db1600",
+  "cssTheme": "Newsprint",
   "theme": "system",
-  "interfaceFontFamily": "Source Sans Pro",
-  "textFontFamily": "Source Sans Pro",
-  "monospaceFontFamily": "Source Code Pro",
+  "interfaceFontFamily": "Literata",
+  "textFontFamily": "Literata",
+  "monospaceFontFamily": "Fira Code",
   "translucency": false,
-  "baseFontSize": 16
+  "baseFontSize": 16,
+  "showRibbon": true
 }
